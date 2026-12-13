@@ -406,7 +406,9 @@ The project helped me understand how the frontend and backend work together in a
 
 Source code and project files are available here:
 
-[GitHub Repository]()
+## GitHub Repository
+
+[GitHub Repository](https://github.com/alisher-balyasnyy/BMI-Calculator.git)
 
 ## 10. Author
 
