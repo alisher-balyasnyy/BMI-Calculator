@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMI Result</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Your BMI Result</h1>
+
+        <h2 id="bmi"></h2>
+        <h3 id="category"></h3>
+
+        <a href="/" class="button-link">Calculate Again</a>
+    </div>
+
+    <script>
+        const params = new URLSearchParams(window.location.search);
+
+        const bmi = params.get('bmi');
+        const category = params.get('category');
+
+        document.getElementById('bmi').textContent = bmi;
+        const categoryElement = document.getElementById('category');
+categoryElement.textContent = category;
+
+if (category === 'Underweight') {
+    categoryElement.classList.add('underweight');
+}
+else if (category === 'Normal weight') {
+    categoryElement.classList.add('normal');
+}
+else if (category === 'Overweight') {
+    categoryElement.classList.add('overweight');
+}
+else if (category === 'Obesity') {
+    categoryElement.classList.add('obese');
+}
+    </script>
+</body>
+</html>

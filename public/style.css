@@ -1,0 +1,93 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px 0;
+    box-sizing: border-box;
+}
+
+.container {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 350px;
+    text-align: center;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    text-align: left;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    color: white;
+    background-color: #009dff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #0284d4;
+}
+
+.button-link {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    margin-top: 10px;
+    color: white;
+    background-color: #009dff;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.button-link:hover {
+    background-color: #0284d4;
+}
+
+/* BMI category colors */
+.underweight {
+    color: #2196f3;
+}
+
+.normal {
+    color: #04AA6D;
+}
+
+.overweight {
+    color: #b8860b;
+}
+
+.obese {
+    color: #e53935;
+}
+
+@media (max-width: 480px) {
+    .container {
+        width: calc(100% - 60px);
+        padding: 25px 20px;
+    }
+}
