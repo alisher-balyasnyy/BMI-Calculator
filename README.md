@@ -88,7 +88,7 @@ Express.js is used to create and manage the web server.
 
 **Screenshot: Project Initialization**
 
-![alt text](screenshots\image.png)
+![alt text](screenshots/image.png)
 
 ### Step 2. Creating the Express Server
 
@@ -115,7 +115,7 @@ The `express.urlencoded()` middleware allows the server to read data submitted t
 
 **Screenshot: Express Server Setup**
 
-![Screenshot](screenshots\image-1.png)
+![Screenshot](screenshots/image-1.png)
 ![Screenshot](screenshots/image-2.png)
 
 ### Step 3. Creating the HTML Form
